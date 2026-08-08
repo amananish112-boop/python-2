@@ -1,0 +1,6 @@
+name = input(" Enter Your Name: ")
+Age = input(" Enter Your Age: ")
+number = input(" enter Your Number: ")
+print("your name is: ",name)
+print("your age is: ",Age)
+print("your number is: ",number)
